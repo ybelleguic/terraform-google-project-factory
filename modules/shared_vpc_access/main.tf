@@ -68,7 +68,7 @@ locals {
       role            = "roles/compute.networkUser"
     }
     "cloudbuild.googleapis.com" : {
-      service_account = "service-${local.service_project_number}@cloudbuild.${local.universe_subdomain}iam.gserviceaccount.com"
+      service_account = "service-${local.service_project_number}@gcp-sa-cloudbuild.${local.universe_subdomain}iam.gserviceaccount.com"
       role            = "roles/compute.networkUser"
     }
   }
